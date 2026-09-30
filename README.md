@@ -1,4 +1,4 @@
-# 🧬 Genetic Feature Selection using GA + AutoML
+# 🧬 Genetic Algorithm Feature Selection
 
 ## 🚀 Overview
 
@@ -6,7 +6,7 @@ This project implements a **hybrid feature selection system** combining:
 
 * 🔍 Filter Method (Mutual Information)
 * 🧬 Genetic Algorithm (GA)
-* 🤖 AutoML-style model evaluation
+* 🤖 Comparison of three models on the selected features
 * 🌐 Interactive Streamlit web app
 
 👉 The goal is to **reduce high-dimensional data while maintaining model performance**.
@@ -44,7 +44,7 @@ Dataset → Preprocessing → Filter → Genetic Algorithm → Selected Features
 * Hybrid feature selection (Filter + GA)
 * Multi-objective fitness optimization
 * Parallel GA using joblib
-* AutoML model comparison (LR, RF, SVM)
+* Model comparison (logistic regression, random forest, SVM)
 * Feature importance visualization
 * Time vs performance analysis
 * Streamlit-based UI
@@ -182,3 +182,7 @@ streamlit run app/app.py
 ## 👨‍💻 Author
 
 Jatin Pal
+
+---
+
+More of my work: **[gilgamish-hub.github.io](https://gilgamish-hub.github.io)**
